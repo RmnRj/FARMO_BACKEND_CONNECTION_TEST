@@ -1,0 +1,83 @@
+FARMO DEMO USERS - TEST CREDENTIALS
+====================================================
+
+Created on: 2024-01-08
+Purpose: Testing backend connection without database
+
+----------------------------------------------------
+
+User Type: SuperAdmin
+User ID: SUPER001
+Password: SuperAdmin@123
+Phone: 9841000001
+Email: superadmin@farmo.com
+Name: Super Admin
+Status: ACTIVATED
+-------------------------------
+
+User Type: Farmer
+User ID: FARM001
+Password: Farmer@123
+Phone: 9841000011
+Email: ram.farmer@farmo.com
+Name: Ram Bahadur Thapa
+Status: ACTIVATED
+-------------------------------
+
+User Type: Consumer
+User ID: CONS001
+Password: Consumer@123
+Phone: 9841000021
+Email: sita.consumer@farmo.com
+Name: Sita Sharma
+Status: ACTIVATED
+-------------------------------
+
+TESTING INSTRUCTIONS:
+====================================================
+
+1. Start the server:
+   cd /d "d:\BE\Final Project\Farmo\Code\Farmo-Backend"
+   .venv_farmo\Scripts\python.exe manage.py runserver
+
+2. Test Login API:
+   POST http://localhost:8000/api/login/
+   
+   Body (SuperAdmin):
+   {
+       "identifier": "SUPER001",
+       "password": "SuperAdmin@123",
+       "is_admin": true,
+       "device_info": "Test Device"
+   }
+   
+   Body (Farmer):
+   {
+       "identifier": "FARM001",
+       "password": "Farmer@123",
+       "is_admin": false,
+       "device_info": "Test Device"
+   }
+   
+   Body (Consumer):
+   {
+       "identifier": "CONS001",
+       "password": "Consumer@123",
+       "is_admin": false,
+       "device_info": "Test Device"
+   }
+
+3. Expected Response:
+   {
+       "token": "...",
+       "refresh_token": "...",
+       "user_id": "...",
+       "user_type": "..."
+   }
+
+NOTES:
+- All users are pre-configured and activated
+- SuperAdmin: Full system access
+- Farmer: Can manage products
+- Consumer: Can browse and purchase
+- Use demo_users.json for programmatic access

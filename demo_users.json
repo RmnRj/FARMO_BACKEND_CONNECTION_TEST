@@ -1,0 +1,96 @@
+{
+  "demo_users": [
+    {
+      "user_id": "SUPER001",
+      "password": "SuperAdmin@123",
+      "phone": "9841000001",
+      "email": "superadmin@farmo.com",
+      "name": "Super Admin",
+      "type": "SuperAdmin",
+      "profile": {
+        "f_name": "Super",
+        "m_name": "",
+        "l_name": "Admin",
+        "province": "Bagmati",
+        "district": "Kathmandu",
+        "municipal": "Kathmandu Metropolitan",
+        "ward": "1",
+        "tole": "Thamel",
+        "dob": "1990-01-01",
+        "sex": "Male",
+        "about": "System SuperAdmin"
+      },
+      "is_admin": true,
+      "profile_status": "ACTIVATED"
+    },
+    {
+      "user_id": "FARM001",
+      "password": "Farmer@123",
+      "phone": "9841000011",
+      "email": "ram.farmer@farmo.com",
+      "name": "Ram Bahadur Thapa",
+      "type": "Farmer",
+      "profile": {
+        "f_name": "Ram",
+        "m_name": "Bahadur",
+        "l_name": "Thapa",
+        "province": "Gandaki",
+        "district": "Kaski",
+        "municipal": "Pokhara Metropolitan",
+        "ward": "5",
+        "tole": "Lakeside",
+        "dob": "1985-05-15",
+        "sex": "Male",
+        "phone02": "9841000012",
+        "facebook": "ram.thapa.farmer",
+        "whatsapp": "9841000011",
+        "about": "Organic vegetable farmer"
+      },
+      "is_admin": false,
+      "profile_status": "ACTIVATED"
+    },
+    {
+      "user_id": "CONS001",
+      "password": "Consumer@123",
+      "phone": "9841000021",
+      "email": "sita.consumer@farmo.com",
+      "name": "Sita Sharma",
+      "type": "Consumer",
+      "profile": {
+        "f_name": "Sita",
+        "m_name": "",
+        "l_name": "Sharma",
+        "province": "Bagmati",
+        "district": "Lalitpur",
+        "municipal": "Lalitpur Metropolitan",
+        "ward": "3",
+        "tole": "Patan Dhoka",
+        "dob": "1992-08-20",
+        "sex": "Female",
+        "facebook": "sita.sharma.consumer",
+        "whatsapp": "9841000021",
+        "about": "Health conscious consumer"
+      },
+      "is_admin": false,
+      "profile_status": "ACTIVATED"
+    }
+  ],
+  "notes": {
+    "created_on": "2024-01-08",
+    "purpose": "Demo users for testing Farmo backend connection",
+    "usage": [
+      "All users are activated and ready to use",
+      "SuperAdmin can create other admins and manage all users",
+      "Farmer can list and manage agricultural products",
+      "Consumer can browse and purchase products",
+      "Use these credentials for testing the application"
+    ],
+    "login_endpoint": "POST /api/login/",
+    "login_example": {
+      "identifier": "SUPER001",
+      "password": "SuperAdmin@123",
+      "is_admin": true,
+      "device_info": "Test Device"
+    }
+  }
+}
